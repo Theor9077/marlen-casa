@@ -1,0 +1,20 @@
+{
+  "name": "Marlen — Assistente da Casa",
+  "short_name": "Marlen",
+  "description": "Assistente virtual especialista em resolver problemas da casa com chamada de vídeo",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "./marlen/marlen-3d-avatar.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
